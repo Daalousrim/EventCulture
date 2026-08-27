@@ -1,4 +1,4 @@
-###EventCulture
+EventCulture
 
 Plateforme Full-Stack de gestion et de réservation d’événements culturels
 
@@ -8,7 +8,7 @@ Le projet répond à un besoin concret de digitalisation du secteur culturel mar
 
 Technologies utilisées
 
-##Frontend
+Frontend
 
 * React.js
 * Vite
@@ -19,7 +19,7 @@ Technologies utilisées
 * Chart.js
 * Leaflet
 
-##Backend
+Backend
 
 * Laravel
 * PHP
@@ -27,7 +27,7 @@ Technologies utilisées
 * Laravel Sanctum
 * Eloquent ORM
 
-##Base de données
+Base de données
 
 * MySQL
 * Relations avec clés étrangères
@@ -35,7 +35,7 @@ Technologies utilisées
 * Procédures stockées
 * Triggers d’audit
 
-##Fonctionnalités
+Fonctionnalités
 
 * Authentification et gestion des rôles :
     * Utilisateur
@@ -51,7 +51,7 @@ Technologies utilisées
 * Support multilingue : français et anglais
 * Gestion des suppressions avec Soft Deletes
 
-##Architecture
+Architecture
 
 Le projet est basé sur une architecture séparant le frontend, le backend et la base de données.
 
@@ -68,7 +68,7 @@ EventCulture
 
 Le frontend React communique avec l’API REST Laravel afin de gérer l’authentification, les événements, les réservations et les différentes fonctionnalités de la plateforme.
 
-##Objectifs du projet
+Objectifs du projet
 
 * Faciliter la découverte des événements culturels.
 * Simplifier la réservation en ligne.
@@ -76,7 +76,7 @@ Le frontend React communique avec l’API REST Laravel afin de gérer l’authen
 * Fournir aux administrateurs des outils de supervision et d’analyse.
 * Contribuer à la digitalisation du secteur culturel marocain.
 
-##Projet de fin d’étude
+Projet de fin d’étude
 
 Projet réalisé dans le cadre de ma formation en Développement Digital — OFPPT.
 

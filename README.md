@@ -86,3 +86,19 @@ Rim Daalous
 
 GitHub : Daalousrim
 
+## Aperçu du projet
+
+### Page d'accueil
+![Homepage](homepage.png)
+
+### Événements
+![Détails de l'événement](event_detail.png)
+
+### Dashboard Administrateur
+![Dashboard Admin](dashboard_admin.png)
+
+### Ticket PDF
+![Ticket PDF](ticket_pdf.png)
+
+### Confirmation par email
+![Confirmation Email](confirmation_email.png)

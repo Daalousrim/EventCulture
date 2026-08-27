@@ -54,7 +54,7 @@ class ReservationController extends Controller
             $evenement->save();
 
             // ✅ Envoi d'email de confirmation
-            Mail::to($reservation->utilisateur->email)->send(new ReservationConfirmation($reservation));
+           //  Mail::to($reservation->utilisateur->email)->send(new ReservationConfirmation($reservation));
 
             return response()->json($reservation, 201);
             

@@ -124,10 +124,10 @@ class EvenementController extends Controller
     return response()->json($evenements);
 }
 
-    // Valider un événement (admin seulement)
+    
     public function valider($id)
     {
-        // Vérifier que l'utilisateur est admin
+        
         if (!auth()->user() || auth()->user()->role !== 'admin') {
             return response()->json(['message' => 'Non autorisé - Admin uniquement'], 403);
         }

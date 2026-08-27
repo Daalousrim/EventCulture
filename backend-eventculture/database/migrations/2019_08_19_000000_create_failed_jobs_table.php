@@ -23,7 +23,7 @@ return new class extends Migration
             $table->timestamp('failed_at')->useCurrent();
         });
     }
-
+/*  Stocker les tâches (jobs) qui ont échoué, pour pouvoir les rejouer plus tard ou les analyser. */
     /**
      * Reverse the migrations.
      *
